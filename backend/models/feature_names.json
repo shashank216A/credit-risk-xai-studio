@@ -1,0 +1,21 @@
+[
+  "loan_amnt",
+  "person_income",
+  "person_emp_length",
+  "loan_int_rate",
+  "loan_percent_income",
+  "cb_person_cred_hist_length",
+  "loan_intent_debt_consolidation",
+  "loan_intent_education",
+  "loan_intent_home",
+  "loan_intent_major_purchase",
+  "loan_intent_personal",
+  "loan_intent_small_business",
+  "loan_grade_A",
+  "loan_grade_B",
+  "loan_grade_C",
+  "loan_grade_D",
+  "loan_grade_E",
+  "cb_person_default_on_file_No",
+  "cb_person_default_on_file_Yes"
+]

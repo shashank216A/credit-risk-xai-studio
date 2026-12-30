@@ -1,0 +1,19 @@
+{
+  "model_name": "LogisticRegression",
+  "roc_auc": 0.8532538659793815,
+  "pr_auc": 0.4311965169535305,
+  "brier_score": 0.15551205184713068,
+  "precision": 0.3709677419354839,
+  "recall": 0.71875,
+  "validation_threshold": 0.5,
+  "optimal_threshold": 0.41,
+  "cost_matrix": {
+    "fp_cost": 1,
+    "fn_cost": 5
+  },
+  "train_samples": 1049,
+  "val_samples": 226,
+  "test_samples": 225,
+  "feature_count": 19,
+  "class_imbalance_ratio": 0.1629711751662971
+}
